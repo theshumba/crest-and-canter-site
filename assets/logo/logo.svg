@@ -1,0 +1,11 @@
+<svg viewBox="0 0 620 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shield -->
+  <g transform="translate(0, 0)">
+    <path d="M100 10 L180 50 L180 160 C180 210 140 245 100 255 C60 245 20 210 20 160 L20 50 Z" stroke="#2C2C2C" stroke-width="1.5" fill="none"/>
+    <text x="100" y="158" text-anchor="middle" font-family="Bodoni Moda, Georgia, serif" font-style="italic" font-size="76" fill="#2C2C2C">C</text>
+  </g>
+  <!-- Wordmark -->
+  <text x="340" y="128" text-anchor="middle" font-family="Bodoni Moda, Georgia, serif" font-size="32" font-weight="400" letter-spacing="0.4em" fill="#2C2C2C">CREST &amp; CANTER</text>
+  <!-- Tagline -->
+  <text x="340" y="162" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="11" font-weight="300" letter-spacing="0.15em" fill="#2C2C2C">THE ART OF EQUESTRIAN PRESENCE</text>
+</svg>
